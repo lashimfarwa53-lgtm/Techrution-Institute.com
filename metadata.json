@@ -1,0 +1,6 @@
+{
+  "name": "Techrution Institute - Digital Academy",
+  "description": "Comprehensive course catalog, AI mastery programs, interactive syllabus viewer, and enrollment portal for Techrution Institute.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
